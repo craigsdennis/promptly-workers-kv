@@ -1,0 +1,23 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "promptly",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-06-03",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true,
+		"head_sampling_rate": 1
+	},
+	"vars": {
+		"ACCESS_TEAM_DOMAIN": "",
+		"ACCESS_AUD": ""
+	},
+	"kv_namespaces": [
+		{
+			"binding": "PROMPTS",
+			"id": "548c66cd52da4f2b90e723ed776c76b2"
+		}
+	]
+}
